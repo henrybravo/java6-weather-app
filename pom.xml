@@ -29,6 +29,12 @@
             <version>2.1</version>
             <scope>provided</scope>
         </dependency>
+        <!-- Jedis 2.9.0 - Last version supporting Java 6 -->
+        <dependency>
+            <groupId>redis.clients</groupId>
+            <artifactId>jedis</artifactId>
+            <version>2.9.0</version>
+        </dependency>
     </dependencies>
     
     <build>

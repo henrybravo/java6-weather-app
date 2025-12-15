@@ -15,10 +15,20 @@
         <servlet-name>WeatherServlet</servlet-name>
         <servlet-class>weather.WeatherServlet</servlet-class>
     </servlet>
-    
+
     <servlet-mapping>
         <servlet-name>WeatherServlet</servlet-name>
         <url-pattern>/api/weather</url-pattern>
     </servlet-mapping>
-    
+
+    <servlet>
+        <servlet-name>RedisStatsServlet</servlet-name>
+        <servlet-class>weather.RedisStatsServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>RedisStatsServlet</servlet-name>
+        <url-pattern>/api/redis-stats</url-pattern>
+    </servlet-mapping>
+
 </web-app>

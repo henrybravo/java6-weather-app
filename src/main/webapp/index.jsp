@@ -120,6 +120,49 @@
             font-size: 12px;
             color: #888;
         }
+        .redis-stats {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            font-size: 11px;
+        }
+        .redis-stats h3 {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            color: #667eea;
+            text-align: center;
+        }
+        .redis-stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+        .redis-stat-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px;
+            background: white;
+            border-radius: 4px;
+        }
+        .redis-stat-label {
+            color: #666;
+            font-weight: 500;
+        }
+        .redis-stat-value {
+            color: #333;
+            font-weight: bold;
+        }
+        .redis-loading {
+            text-align: center;
+            color: #999;
+            font-size: 11px;
+        }
+        .redis-error {
+            text-align: center;
+            color: #e74c3c;
+            font-size: 11px;
+        }
     </style>
 </head>
 <body>
@@ -143,8 +186,16 @@
         <div class="java-badge">
             <i class="fab fa-java"></i> Powered by Java 6 + Tomcat 7
         </div>
+
+        <div class="redis-stats">
+            <h3><i class="fas fa-database"></i> Redis Statistics</h3>
+            <div id="redis-stats-content" class="redis-loading">
+                <i class="fas fa-spinner fa-spin"></i> Loading Redis stats...
+            </div>
+        </div>
     </div>
 
     <script src="js/weather.js"></script>
+    <script src="js/redis-stats.js"></script>
 </body>
 </html>
